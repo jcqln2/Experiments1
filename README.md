@@ -1,6 +1,6 @@
 # Image Classifier ML App
 
-A beautiful web application that uses deep learning to classify images. Upload any image and discover what's in it using a high-accuracy EfficientNet-B3 model with test-time augmentation.
+A simple web application that uses deep learning to classify images. Upload any image and discover what's in it using a high-accuracy EfficientNet-B3 model with test-time augmentation.
 
 ## Features
 
